@@ -1,0 +1,11 @@
+# robots.txt for empathhealth.in
+# Empath HIMS - Holistic Synergicare Technologies
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://empathhealth.in/sitemap.xml
+
+# Crawl-delay (optional, be polite to crawlers)
+Crawl-delay: 1

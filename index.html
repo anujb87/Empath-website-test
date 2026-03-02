@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Primary Meta Tags -->
+    <title>Empath HIMS — Healthcare Reimagined | Hospital Information Management System</title>
+    <meta name="title" content="Empath HIMS — Healthcare Reimagined | Hospital Information Management System">
+    <meta name="description" content="Empath HIMS is a next-generation, cloud-based Hospital Information Management System by Holistic Synergicare Technologies. Streamline clinical workflows, billing, OPD/IPD management, lab, pharmacy and more. Designed by doctors, for doctors.">
+    <meta name="keywords" content="HIMS, Hospital Information Management System, Hospital Management Software, EHR, EMR, Empath HIMS, Holistic Synergicare, hospital billing software, OPD management, IPD management, clinic management, healthcare software India, hospital software Haryana, hospital software Punjab">
+    <meta name="author" content="Holistic Synergicare Technologies">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="7 days">
+    <link rel="canonical" href="https://empathhealth.in/">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://empathhealth.in/">
+    <meta property="og:title" content="Empath HIMS — Healthcare Reimagined">
+    <meta property="og:description" content="Next-generation Hospital Information Management System. Streamline clinical workflows, go paperless, and enhance patient care. Designed by doctors, for doctors.">
+    <meta property="og:site_name" content="Empath HIMS">
+    <meta property="og:locale" content="en_IN">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://empathhealth.in/">
+    <meta name="twitter:title" content="Empath HIMS — Healthcare Reimagined">
+    <meta name="twitter:description" content="Next-generation Hospital Information Management System. Streamline clinical workflows, go paperless, and enhance patient care.">
+
+    <!-- Geo Tags -->
+    <meta name="geo.region" content="IN-HR">
+    <meta name="geo.placename" content="Gurugram">
+
+    <!-- Favicon (inline SVG as data URI) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f766e'/%3E%3Cpath d='M26 16h-5l-3.5 10.5L11 5.5 7.5 16H2' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Empath HIMS",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Web",
+        "description": "Next-generation Hospital Information Management System (HIMS) for modern hospitals and healthcare providers.",
+        "offers": {
+            "@type": "Offer",
+            "availability": "https://schema.org/InStock",
+            "priceCurrency": "INR"
+        },
+        "creator": {
+            "@type": "Organization",
+            "name": "Holistic Synergicare Technologies",
+            "url": "https://empathhealth.in",
+            "email": "info@empathhealth.in",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Gurugram",
+                "addressRegion": "Haryana",
+                "addressCountry": "IN"
+            }
+        }
+    }
+    </script>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --teal-950: #082f2f;
+            --teal-900: #0d3b3b;
+            --teal-800: #115e5e;
+            --teal-700: #0f766e;
+            --teal-600: #0d9488;
+            --teal-500: #14b8a6;
+            --teal-400: #2dd4bf;
+            --teal-300: #5eead4;
+            --teal-200: #99f6e4;
+            --teal-100: #ccfbf1;
+            --teal-50: #f0fdfa;
+            --slate-900: #0f172a;
+            --slate-800: #1e293b;
+            --slate-700: #334155;
+            --slate-600: #475569;
+            --slate-500: #64748b;
+            --slate-400: #94a3b8;
+            --slate-300: #cbd5e1;
+            --slate-200: #e2e8f0;
+            --slate-100: #f1f5f9;
+            --slate-50: #f8fafc;
+            --white: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            color: var(--slate-700);
+            background: var(--white);
+            line-height: 1.65;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--slate-900);
+        }
+
+        .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+        /* ─── NAV ─── */
+        nav {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(0,0,0,0.06);
+            transition: box-shadow 0.3s;
+        }
+        nav.scrolled { box-shadow: 0 2px 32px rgba(0,0,0,0.07); }
+
+        .nav-inner {
+            max-width: 1180px; margin: 0 auto; padding: 0 24px;
+            display: flex; align-items: center; justify-content: space-between; height: 68px;
+        }
+
+        .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+        .logo-mark {
+            width: 38px; height: 38px; background: var(--teal-700); border-radius: 10px;
+            display: flex; align-items: center; justify-content: center;
+        }
+        .logo-mark svg { width: 22px; height: 22px; }
+        .logo-text {
+            font-family: 'Playfair Display', serif; font-size: 1.35rem;
+            font-weight: 700; color: var(--teal-900); letter-spacing: -0.02em;
+        }
+
+        .nav-links { display: flex; align-items: center; gap: 28px; list-style: none; }
+        .nav-links a {
+            text-decoration: none; color: var(--slate-600); font-size: 0.9rem;
+            font-weight: 500; transition: color 0.2s; letter-spacing: 0.01em;
+        }
+        .nav-links a:hover { color: var(--teal-700); }
+
+        .btn {
+            padding: 10px 22px; border-radius: 8px; font-weight: 600; font-size: 0.9rem;
+            border: none; cursor: pointer; text-decoration: none; display: inline-flex;
+            align-items: center; gap: 8px; transition: all 0.2s; letter-spacing: 0.01em;
+        }
+        .btn-primary { background: var(--teal-700); color: #fff !important; }
+        .btn-primary:hover { background: var(--teal-800); transform: translateY(-1px); }
+
+        .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 8px; background: none; border: none; }
+        .hamburger span { width: 22px; height: 2px; background: var(--slate-700); border-radius: 2px; transition: 0.3s; }
+
+        .mobile-menu {
+            display: none; position: fixed; top: 68px; left: 0; right: 0;
+            background: var(--white); border-bottom: 1px solid var(--slate-200);
+            padding: 16px 24px; z-index: 999; box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+        }
+        .mobile-menu.active { display: block; }
+        .mobile-menu a { display: block; padding: 12px 0; color: var(--slate-700); text-decoration: none; font-weight: 500; border-bottom: 1px solid var(--slate-100); }
+        .mobile-menu .btn-primary { margin-top: 12px; width: 100%; justify-content: center; border-radius: 8px; padding: 12px; text-align: center; background: var(--teal-700); color: #fff; }
+
+        /* ─── HERO ─── */
+        .hero {
+            padding: 140px 0 100px;
+            background: linear-gradient(160deg, #f0fdfa 0%, #fff 40%, #f0f9ff 80%, #f0fdfa 100%);
+            position: relative; overflow: hidden;
+        }
+        .hero::before {
+            content: ''; position: absolute; top: -120px; right: -120px; width: 500px; height: 500px;
+            background: radial-gradient(circle, rgba(14,184,166,0.07) 0%, transparent 70%); border-radius: 50%;
+        }
+        .hero::after {
+            content: ''; position: absolute; bottom: -80px; left: -80px; width: 400px; height: 400px;
+            background: radial-gradient(circle, rgba(14,184,166,0.05) 0%, transparent 70%); border-radius: 50%;
+        }
+
+        .hero-inner { max-width: 760px; margin: 0 auto; text-align: center; position: relative; z-index: 1; }
+        .hero-badge {
+            display: inline-flex; align-items: center; gap: 6px;
+            padding: 7px 18px; background: var(--teal-100); color: var(--teal-800);
+            border-radius: 24px; font-size: 0.82rem; font-weight: 600; margin-bottom: 28px;
+            letter-spacing: 0.03em;
+        }
+        .hero-badge svg { width: 14px; height: 14px; }
+
+        .hero h1 { font-size: 3.4rem; line-height: 1.12; margin-bottom: 22px; letter-spacing: -0.02em; }
+        .hero h1 span { color: var(--teal-700); }
+        .hero .hero-sub {
+            font-size: 1.12rem; color: var(--slate-500); margin-bottom: 20px; line-height: 1.75; max-width: 600px; margin-left: auto; margin-right: auto;
+        }
+
+        .hero-pills {
+            display: flex; justify-content: center; gap: 12px; margin-bottom: 36px; flex-wrap: wrap;
+        }
+        .hero-pill {
+            display: inline-flex; align-items: center; gap: 6px;
+            padding: 6px 16px; border-radius: 20px; font-size: 0.82rem; font-weight: 600;
+            background: var(--white); border: 1px solid var(--slate-200); color: var(--slate-700);
+        }
+        .hero-pill svg { width: 14px; height: 14px; color: var(--teal-600); }
+
+        .hero-cta { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+
+        /* ─── SECTION UTILS ─── */
+        .section-label {
+            font-size: 0.78rem; font-weight: 700; color: var(--teal-700);
+            text-transform: uppercase; letter-spacing: 0.12em; margin-bottom: 10px;
+        }
+        .section-header { text-align: center; max-width: 620px; margin: 0 auto 56px; }
+        .section-header h2 { font-size: 2.3rem; margin-bottom: 14px; letter-spacing: -0.02em; }
+        .section-header p { color: var(--slate-500); font-size: 1.02rem; }
+
+        .fade-in {
+            opacity: 0; transform: translateY(20px);
+            transition: opacity 0.55s ease-out, transform 0.55s ease-out;
+        }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+        /* ─── WHY CHOOSE US ─── */
+        .why-us { padding: 100px 0; background: var(--white); }
+
+        .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+
+        .why-card {
+            padding: 30px 26px; border-radius: 16px; border: 1px solid var(--slate-200);
+            background: var(--slate-50); transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+            position: relative; overflow: hidden;
+        }
+        .why-card:hover { transform: translateY(-4px); box-shadow: 0 12px 36px rgba(0,0,0,0.06); border-color: var(--teal-300); }
+
+        .why-icon {
+            width: 48px; height: 48px; border-radius: 12px; background: var(--teal-100);
+            display: flex; align-items: center; justify-content: center; margin-bottom: 18px;
+        }
+        .why-icon svg { width: 24px; height: 24px; color: var(--teal-700); }
+
+        .why-card h3 {
+            font-family: 'DM Sans', sans-serif; font-size: 1.02rem; font-weight: 700;
+            color: var(--slate-900); margin-bottom: 8px;
+        }
+        .why-card p { color: var(--slate-500); font-size: 0.9rem; line-height: 1.6; }
+
+        /* ─── MODULES ─── */
+        .modules { padding: 100px 0; background: var(--teal-950); color: #fff; }
+        .modules .section-label { color: var(--teal-400); }
+        .modules .section-header h2 { color: #fff; }
+        .modules .section-header p { color: var(--slate-400); }
+        .modules-note {
+            text-align: center; margin-top: 36px; font-size: 0.85rem; color: var(--teal-400);
+            font-style: italic;
+        }
+
+        .modules-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+
+        .mod-card {
+            padding: 26px 22px; border-radius: 14px;
+            background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08);
+            transition: all 0.25s;
+        }
+        .mod-card:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.15); transform: translateY(-3px); }
+
+        .mod-icon {
+            width: 42px; height: 42px; border-radius: 10px;
+            background: rgba(45,212,191,0.12); display: flex; align-items: center; justify-content: center; margin-bottom: 14px;
+        }
+        .mod-icon svg { width: 22px; height: 22px; color: var(--teal-400); }
+
+        .mod-card h3 { font-family: 'DM Sans', sans-serif; font-size: 0.95rem; font-weight: 700; color: #fff; margin-bottom: 6px; }
+        .mod-card p { color: var(--slate-400); font-size: 0.85rem; line-height: 1.55; }
+
+        /* ─── ABOUT ─── */
+        .about { padding: 100px 0; background: var(--slate-50); }
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+        .about-left .section-label { text-align: left; }
+        .about-left h2 { font-size: 2.3rem; margin-bottom: 18px; letter-spacing: -0.02em; }
+        .about-left > p { font-size: 1.02rem; color: var(--slate-600); margin-bottom: 28px; line-height: 1.75; }
+
+        .vm-card {
+            padding: 22px; border-radius: 12px; border: 1px solid var(--slate-200);
+            background: var(--white); margin-bottom: 16px;
+        }
+        .vm-card:last-child { margin-bottom: 0; }
+        .vm-card h4 {
+            font-family: 'DM Sans', sans-serif; font-size: 0.95rem; font-weight: 700;
+            color: var(--teal-800); margin-bottom: 6px; display: flex; align-items: center; gap: 8px;
+        }
+        .vm-card h4 svg { flex-shrink: 0; }
+        .vm-card p { color: var(--slate-600); font-size: 0.9rem; line-height: 1.65; }
+
+        /* Timeline */
+        .timeline { position: relative; padding-left: 32px; }
+        .timeline::before {
+            content: ''; position: absolute; left: 14px; top: 8px; bottom: 8px;
+            width: 2px; background: linear-gradient(to bottom, var(--teal-400), var(--teal-200));
+        }
+        .tl-item { position: relative; padding-bottom: 32px; }
+        .tl-item:last-child { padding-bottom: 0; }
+        .tl-dot {
+            position: absolute; left: -32px; top: 2px; width: 28px; height: 28px;
+            border-radius: 50%; background: var(--teal-700); display: flex; align-items: center;
+            justify-content: center; color: #fff; font-size: 0.55rem; font-weight: 800; z-index: 1;
+            border: 3px solid var(--slate-50);
+        }
+        .tl-item h4 {
+            font-family: 'DM Sans', sans-serif; font-size: 0.95rem; font-weight: 700;
+            color: var(--slate-900); margin-bottom: 2px;
+        }
+        .tl-year { font-size: 0.78rem; font-weight: 700; color: var(--teal-700); margin-bottom: 4px; }
+        .tl-item p { color: var(--slate-500); font-size: 0.88rem; line-height: 1.6; }
+
+        /* ─── ADVISORY ─── */
+        .advisory { padding: 80px 0; background: var(--white); }
+        .advisory-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+
+        .adv-card {
+            background: var(--slate-50); border-radius: 12px; padding: 22px 14px; text-align: center;
+            border: 1px solid var(--slate-200); transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .adv-card:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(0,0,0,0.05); }
+
+        .adv-avatar {
+            width: 64px; height: 64px; border-radius: 50%;
+            background: linear-gradient(135deg, var(--teal-100), var(--teal-50));
+            display: flex; align-items: center; justify-content: center;
+            margin: 0 auto 12px; font-family: 'Playfair Display', serif;
+            font-size: 1.15rem; font-weight: 700; color: var(--teal-800);
+        }
+        .adv-card h4 { font-family: 'DM Sans', sans-serif; font-size: 0.85rem; font-weight: 700; color: var(--slate-900); margin-bottom: 2px; }
+        .adv-spec { font-size: 0.78rem; color: var(--teal-700); font-weight: 500; }
+
+        /* ─── HOSPITALS ─── */
+        .hospitals { padding: 80px 0; background: var(--slate-50); }
+        .hosp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+
+        .state-card { background: var(--white); border-radius: 16px; padding: 28px; border: 1px solid var(--slate-200); }
+        .state-hdr {
+            display: flex; align-items: center; gap: 10px; margin-bottom: 18px;
+            padding-bottom: 14px; border-bottom: 2px solid var(--teal-400);
+        }
+        .state-hdr svg { color: var(--teal-700); flex-shrink: 0; }
+        .state-hdr h3 { font-family: 'DM Sans', sans-serif; font-size: 1.08rem; font-weight: 700; color: var(--teal-900); }
+
+        .hosp-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+        .hosp-list li {
+            display: flex; align-items: center; gap: 10px;
+            font-size: 0.9rem; color: var(--slate-700); padding: 6px 0;
+        }
+        .hosp-list li svg { flex-shrink: 0; color: var(--teal-600); width: 15px; height: 15px; }
+
+        /* ─── CONTACT ─── */
+        .contact { padding: 100px 0; background: var(--white); }
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+        .contact-info h2 { font-size: 2.2rem; margin-bottom: 14px; letter-spacing: -0.02em; }
+        .contact-info > p { color: var(--slate-500); font-size: 1.02rem; margin-bottom: 36px; line-height: 1.75; }
+
+        .c-detail { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 24px; }
+        .c-icon {
+            width: 44px; height: 44px; border-radius: 11px; background: var(--teal-50);
+            display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+        }
+        .c-icon svg { color: var(--teal-700); width: 20px; height: 20px; }
+        .c-detail h4 { font-family: 'DM Sans', sans-serif; font-size: 0.78rem; font-weight: 600; color: var(--slate-400); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 3px; }
+        .c-detail p, .c-detail a { color: var(--slate-700); font-size: 0.95rem; text-decoration: none; }
+        .c-detail a:hover { color: var(--teal-700); }
+
+        .form-card {
+            background: var(--slate-50); border-radius: 18px; padding: 36px;
+            border: 1px solid var(--slate-200);
+        }
+        .form-card h3 { font-size: 1.3rem; margin-bottom: 22px; text-align: center; }
+
+        .fg { margin-bottom: 16px; }
+        .fg label { display: block; font-size: 0.85rem; font-weight: 600; color: var(--slate-700); margin-bottom: 5px; }
+        .fg .req { color: #ef4444; }
+        .fg input, .fg select, .fg textarea {
+            width: 100%; padding: 11px 14px; border: 1px solid var(--slate-200); border-radius: 9px;
+            font-family: 'DM Sans', sans-serif; font-size: 0.92rem; color: var(--slate-700);
+            background: var(--white); transition: border-color 0.2s, box-shadow 0.2s; outline: none;
+        }
+        .fg input:focus, .fg select:focus, .fg textarea:focus { border-color: var(--teal-500); box-shadow: 0 0 0 3px rgba(20,184,166,0.1); }
+        .fg textarea { resize: vertical; min-height: 80px; }
+
+        .form-submit {
+            width: 100%; padding: 12px; background: var(--teal-700); color: #fff; border: none;
+            border-radius: 9px; font-family: 'DM Sans', sans-serif; font-size: 0.95rem;
+            font-weight: 600; cursor: pointer; transition: all 0.2s; margin-top: 6px;
+        }
+        .form-submit:hover { background: var(--teal-800); transform: translateY(-1px); }
+
+        /* ─── FOOTER ─── */
+        footer { background: var(--slate-900); padding: 40px 0 28px; color: var(--slate-400); }
+        .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+        .footer-left { display: flex; align-items: center; gap: 10px; }
+        .footer-logo {
+            width: 32px; height: 32px; background: var(--teal-700); border-radius: 8px;
+            display: flex; align-items: center; justify-content: center;
+        }
+        .footer-brand { font-family: 'Playfair Display', serif; font-size: 1.08rem; font-weight: 700; color: #fff; }
+        .footer-links a { color: var(--slate-400); text-decoration: none; font-size: 0.88rem; transition: color 0.2s; }
+        .footer-links a:hover { color: var(--teal-400); }
+        .footer-bottom { text-align: center; margin-top: 28px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.06); font-size: 0.82rem; }
+
+        /* ─── MODAL ─── */
+        .modal-overlay {
+            display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.45);
+            z-index: 2000; justify-content: center; align-items: center; padding: 24px;
+            backdrop-filter: blur(4px);
+        }
+        .modal-overlay.active { display: flex; }
+        .modal {
+            background: var(--white); border-radius: 18px; padding: 36px; max-width: 500px;
+            width: 100%; max-height: 90vh; overflow-y: auto; position: relative;
+            animation: modalIn 0.3s ease-out;
+        }
+        @keyframes modalIn { from { opacity: 0; transform: translateY(16px) scale(0.97); } to { opacity: 1; transform: translateY(0) scale(1); } }
+        .modal-close {
+            position: absolute; top: 14px; right: 14px; width: 34px; height: 34px; border-radius: 50%;
+            border: none; background: var(--slate-100); cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background 0.2s;
+        }
+        .modal-close:hover { background: var(--slate-200); }
+        .modal h3 { font-size: 1.4rem; margin-bottom: 6px; }
+        .modal > p { color: var(--slate-500); font-size: 0.9rem; margin-bottom: 24px; }
+        .modal .form-success { display: none; text-align: center; padding: 24px 0; }
+        .modal .form-success svg { color: var(--teal-500); margin-bottom: 12px; }
+        .modal .form-success h4 { font-family: 'DM Sans', sans-serif; font-size: 1.1rem; font-weight: 700; color: var(--slate-900); margin-bottom: 6px; }
+        .modal .form-success p { color: var(--slate-500); font-size: 0.9rem; }
+
+        /* ─── RESPONSIVE ─── */
+        @media (max-width: 1024px) {
+            .modules-grid, .why-grid { grid-template-columns: repeat(2, 1fr); }
+            .advisory-grid { grid-template-columns: repeat(3, 1fr); }
+        }
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hamburger { display: flex; }
+            .hero h1 { font-size: 2.3rem; }
+            .hero { padding: 120px 0 70px; }
+            .hosp-grid, .about-grid, .contact-grid { grid-template-columns: 1fr; }
+            .modules-grid, .why-grid { grid-template-columns: 1fr; }
+            .advisory-grid { grid-template-columns: repeat(2, 1fr); }
+            .section-header h2, .about-left h2, .contact-info h2 { font-size: 1.8rem; }
+            .footer-inner { flex-direction: column; text-align: center; }
+        }
+        @media (max-width: 480px) {
+            .hero h1 { font-size: 1.9rem; }
+            .advisory-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+            .adv-card { padding: 16px 10px; }
+            .modal { padding: 28px 20px; }
+            .form-card { padding: 28px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+    <div class="nav-inner">
+        <a href="#" class="logo">
+            <div class="logo-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+            <span class="logo-text">Empath</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#why-us">Why Us</a></li>
+            <li><a href="#modules">Modules</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#hospitals">Hospitals</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#" class="btn btn-primary" onclick="openModal(event)">Book a Free Demo</a></li>
+        </ul>
+        <button class="hamburger" onclick="toggleMobile()" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+    <a href="#why-us" onclick="closeMobile()">Why Us</a>
+    <a href="#modules" onclick="closeMobile()">Modules</a>
+    <a href="#about" onclick="closeMobile()">About</a>
+    <a href="#hospitals" onclick="closeMobile()">Hospitals</a>
+    <a href="#contact" onclick="closeMobile()">Contact</a>
+    <a href="#" class="btn-primary" onclick="openModal(event); closeMobile();">Book a Free Demo</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-inner fade-in">
+            <div class="hero-badge">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                Introducing Empath HIMS
+            </div>
+            <h1>Healthcare <span>Reimagined</span></h1>
+            <p class="hero-sub">A next-generation, integrated Hospital Information Management System built for the dynamic needs of modern hospitals and healthcare providers.</p>
+            <div class="hero-pills">
+                <span class="hero-pill"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg> Faster</span>
+                <span class="hero-pill"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Smarter</span>
+                <span class="hero-pill"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg> Adaptable</span>
+            </div>
+            <div class="hero-cta">
+                <a href="#" class="btn btn-primary" onclick="openModal(event)">
+                    Book a Free Demo
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why-us" id="why-us">
+    <div class="container">
+        <div class="section-header fade-in">
+            <div class="section-label">Why Choose Empath</div>
+            <h2>Designed by Doctors, for Doctors</h2>
+            <p>A clinically-oriented HIMS tailored for real-world healthcare challenges with smart tools to enhance patient experience.</p>
+        </div>
+        <div class="why-grid">
+            <div class="why-card fade-in">
+                <div class="why-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M12 18v-6M9 15h6"/></svg></div>
+                <h3>Clinical Oriented Design</h3>
+                <p>Customized specialty-wise OPD sheets designed by practising doctors, ensuring intuitive workflows that match real clinical needs.</p>
+            </div>
+            <div class="why-card fade-in">
+                <div class="why-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg></div>
+                <h3>Flexible Deployment</h3>
+                <p>Choose between local server control or cloud convenience. Enjoy data privacy, on-site security, and reliable offline functionality — no internet needed.</p>
+            </div>
+            <div class="why-card fade-in">
+                <div class="why-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div>
+                <h3>WhatsApp Integration</h3>
+                <p>Streamline communication with integrated WhatsApp for OTPs, patient updates, bills, lab reports, and prescriptions — all delivered instantly.</p>
+            </div>
+            <div class="why-card fade-in">
+                <div class="why-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg></div>
+                <h3>POS Billing Integration</h3>
+                <p>Generate dynamic QR codes, capture payments in real-time, and automate transaction records effortlessly with streamlined POS billing.</p>
+            </div>
+            <div class="why-card fade-in">
+                <div class="why-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+                <h3>Offline Functionality</h3>
+                <p>With local server provision, enjoy ultimate data privacy, on-site security, and reliable operation even without internet connectivity.</p>
+            </div>
+            <div class="why-card fade-in">
+                <div class="why-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 2v6h-6M2.5 22v-6h6M2 11.5a10 10 0 0118.8-4.3M22 12.5a10 10 0 01-18.8 4.2"/></svg></div>
+                <h3>Data Backup Solutions</h3>
+                <p>Manual and automatic data backup solutions ensure complete system recovery. Your patient data is always safe and recoverable.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- MODULES -->
+<section class="modules" id="modules">
+    <div class="container">
+        <div class="section-header fade-in">
+            <div class="section-label">Our Offerings</div>
+            <h2>Comprehensive HIMS Modules</h2>
+            <p>End-to-end modules covering administrative, clinical and patient engagement workflows.</p>
+        </div>
+        <div class="modules-grid">
+            <div class="mod-card fade-in">
+                <div class="mod-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4-4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
+                <h3>Registration Module</h3>
+                <p>Patient, doctor & staff registration with UHID management and unified digital identity across visits.</p>
+            </div>
+            <div class="mod-card fade-in">
+                <div class="mod-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+                <h3>Patient Visit Management</h3>
+                <p>Manage OPD & IPD visit creation, tracking and workflow from arrival to discharge.</p>
+            </div>
+            <div class="mod-card fade-in">
+                <div class="mod-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg></div>
+                <h3>Billing & Reconciliation</h3>
+                <p>Automated OPD & IPD billing with GST compliance, multi-mode payments, and real-time reconciliation.</p>
+            </div>
+            <div class="mod-card fade-in">
+                <div class="mod-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+                <h3>User Access Management</h3>
+                <p>Role-based security with single sign-on, audit logging, and encrypted data for complete access control.</p>
+            </div>
+            <div class="mod-card fade-in">
+                <div class="mod-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M12 18v-6M9 15h6"/></svg></div>
+                <h3>OPD Clinical Documentation</h3>
+                <p>Specialty-wise templates for prescriptions, consultation notes, and patient history — designed by doctors.</p>
+            </div>
+            <div class="mod-card fade-in">
+                <div class="mod-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+                <h3>Appointment Scheduling</h3>
+                <p>Doctor availability management, online booking, automated reminders, and token system integration.</p>
+            </div>
+            <div class="mod-card fade-in">
+                <div class="mod-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+                <h3>IPD & A/D/T Management</h3>
+                <p>Admissions, discharges, transfers, bed allocation, ward management, and clinical documentation.</p>
+            </div>
+            <div class="mod-card fade-in">
+                <div class="mod-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/></svg></div>
+                <h3>Laboratory (LIMS)</h3>
+                <p>Lab orders, sample tracking, test results, report generation — integrated with clinical records.</p>
+            </div>
+            <div class="mod-card fade-in">
+                <div class="mod-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+                <h3>OT Management</h3>
+                <p>OT scheduling, surgeon assignment, pre/post-op checklists, anaesthesia records and surgical notes.</p>
+            </div>
+            <div class="mod-card fade-in">
+                <div class="mod-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4-4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+                <h3>HR Module</h3>
+                <p>Staff management, attendance, payroll processing, leave management, and role-based access across departments.</p>
+            </div>
+            <div class="mod-card fade-in">
+                <div class="mod-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 002 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0022 16z"/></svg></div>
+                <h3>Inventory Management</h3>
+                <p>Track stock levels, automate purchase orders, manage vendors, and handle store inventory with expiry alerts.</p>
+            </div>
+            <div class="mod-card fade-in">
+                <div class="mod-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 012-2h10a2 2 0 012 2z"/></svg></div>
+                <h3>Pharmacy Management</h3>
+                <p>Drug inventory, dispensing, prescription processing, batch tracking, and expiry management.</p>
+            </div>
+            <div class="mod-card fade-in">
+                <div class="mod-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></div>
+                <h3>Consent Module</h3>
+                <p>Digital consent management with customizable templates, e-signatures, and complete audit trails.</p>
+            </div>
+            <div class="mod-card fade-in">
+                <div class="mod-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
+                <h3>MIS & Revenue Reports</h3>
+                <p>Actionable dashboards and analytics covering key hospital metrics for informed decision-making.</p>
+            </div>
+        </div>
+        <p class="modules-note fade-in">* All modules are completely customisable as per your hospital workflow</p>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-left fade-in">
+                <div class="section-label">About Us</div>
+                <h2>Building the Future of Hospital Management</h2>
+                <p>Holistic Synergicare Technologies is a dedicated digital health tech company that works with hospitals and clinics in building out a next generation of integrated Hospital Information Management System (HIMS), tailored for the dynamic needs of modern hospitals & healthcare providers.</p>
+                <div>
+                    <div class="vm-card">
+                        <h4>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                            Our Vision
+                        </h4>
+                        <p>Re-imagining a future where technology and healthcare join hands together — where data is no longer locked in electronic silos but is used in a clinical decision making process to significantly improve patient outcomes.</p>
+                    </div>
+                    <div class="vm-card">
+                        <h4>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            Our Mission
+                        </h4>
+                        <p>Cultivate a digital health ecosystem and transform hospitals into smart healthcare facilities making them super efficient and paperless, empowering doctors with intuitive, user-friendly tools that enable informed decision making, enhancing patient care at every level.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="fade-in">
+                <div class="section-label">Our Journey So Far</div>
+                <div style="height: 12px;"></div>
+                <div class="timeline">
+                    <div class="tl-item">
+                        <div class="tl-dot"></div>
+                        <div class="tl-year">2019</div>
+                        <h4>Inception of VisionMars EHR</h4>
+                        <p>Created by Dr. Randeep Singla, the system initially supported his own practice, laying the foundation for further development.</p>
+                    </div>
+                    <div class="tl-item">
+                        <div class="tl-dot"></div>
+                        <div class="tl-year">2020–2023</div>
+                        <h4>Initial Adoption & Growth</h4>
+                        <p>The MARS EHR system expanded to 15 clinics across two states, proving its effectiveness in addressing clinician pain points & marking the system as a viable solution for broader adoption.</p>
+                    </div>
+                    <div class="tl-item">
+                        <div class="tl-dot"></div>
+                        <div class="tl-year">2024</div>
+                        <h4>Creation of Empath HIMS</h4>
+                        <p>Collaboration with co-founders to transition from a specialized EHR tool to a comprehensive Hospital Information Management Solution (HIMS).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ADVISORY -->
+<section class="advisory">
+    <div class="container">
+        <div class="section-header fade-in">
+            <div class="section-label">Advisory Board</div>
+            <h2>Our Medical Advisors</h2>
+            <p>A distinguished group of medical professionals whose expertise has been instrumental in developing our clinical modules.</p>
+        </div>
+        <div class="advisory-grid fade-in">
+            <div class="adv-card"><div class="adv-avatar">RS</div><h4>Dr. Randeep Singla</h4><div class="adv-spec">Cardiology</div></div>
+            <div class="adv-card"><div class="adv-avatar">DK</div><h4>Dr. Devesh Kumar</h4><div class="adv-spec">Cardiology</div></div>
+            <div class="adv-card"><div class="adv-avatar">RG</div><h4>Dr. Rishi Pal Gupta</h4><div class="adv-spec">ENT</div></div>
+            <div class="adv-card"><div class="adv-avatar">LG</div><h4>Dr. Lalit Gupta</h4><div class="adv-spec">ENT</div></div>
+            <div class="adv-card"><div class="adv-avatar">AA</div><h4>Dr. Aman Agarwal</h4><div class="adv-spec">Ophthalmology</div></div>
+            <div class="adv-card"><div class="adv-avatar">AA</div><h4>Dr. Ajay Agarwal</h4><div class="adv-spec">Internal Medicine</div></div>
+            <div class="adv-card"><div class="adv-avatar">VA</div><h4>Dr. Vivek Agarwal</h4><div class="adv-spec">Dermatology</div></div>
+            <div class="adv-card"><div class="adv-avatar">PM</div><h4>Dr. Pawan Mittal</h4><div class="adv-spec">Urology</div></div>
+            <div class="adv-card"><div class="adv-avatar">BT</div><h4>Dr. Bodhraj Thakur</h4><div class="adv-spec">Urology</div></div>
+            <div class="adv-card"><div class="adv-avatar">RG</div><h4>Dr. Raj Kumar Garg</h4><div class="adv-spec">Orthopedics</div></div>
+            <div class="adv-card"><div class="adv-avatar">VA</div><h4>Dr. Vivek Ahuja</h4><div class="adv-spec">Orthopedics</div></div>
+            <div class="adv-card"><div class="adv-avatar">TA</div><h4>Dr. Tulika Agarwal</h4><div class="adv-spec">Gynaecology</div></div>
+        </div>
+    </div>
+</section>
+
+<!-- HOSPITALS -->
+<section class="hospitals" id="hospitals">
+    <div class="container">
+        <div class="section-header fade-in">
+            <div class="section-label">Our Trusted Clients & Presence</div>
+            <h2>Hospitals Using Empath HIMS</h2>
+        </div>
+        <div class="hosp-grid fade-in">
+            <div class="state-card">
+                <div class="state-hdr">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <h3>Haryana</h3>
+                </div>
+                <ul class="hosp-list">
+                    <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Eros Hospital, Karnal</li>
+                    <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Rama Hospital, Karnal</li>
+                    <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Dr Mangla Hospital, Kurukshetra</li>
+                    <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Kilkari Hospital, Kurukshetra</li>
+                    <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Agarwal Nursing Home, Kurukshetra</li>
+                    <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Dr. Vivek Skin Clinic, Kurukshetra</li>
+                    <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Shivam Child Hospital, Kurukshetra</li>
+                    <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Pawan Surgical Hospital, Kurukshetra</li>
+                    <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Dr Lalit ENT Care Center</li>
+                </ul>
+            </div>
+            <div class="state-card">
+                <div class="state-hdr">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <h3>Punjab</h3>
+                </div>
+                <ul class="hosp-list">
+                    <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Orthomax Bone &amp; Joint Hospital, Derabassi</li>
+                    <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>VCare Hospital, Mohali</li>
+                    <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Divanta Heart Centre, Ropar</li>
+                    <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>MK Skin Care Clinic, Ludhiana</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <div class="container">
+        <div class="contact-grid">
+            <div class="contact-info fade-in">
+                <div class="section-label">Get in Touch</div>
+                <h2>Let's Transform Your Hospital</h2>
+                <p>Think of us as your dedicated healthcare technology consultants. See how Empath HIMS can streamline your hospital operations and create digital magic for a reimagined healthcare experience.</p>
+                <div class="c-detail">
+                    <div class="c-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+                    <div><h4>Email Us</h4><a href="mailto:info@empathhealth.in">info@empathhealth.in</a></div>
+                </div>
+                <div class="c-detail">
+                    <div class="c-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+                    <div><h4>Location</h4><p>Gurugram, Haryana</p></div>
+                </div>
+            </div>
+            <div class="form-card fade-in">
+                <h3>Book a Demo</h3>
+                <form id="contactForm" onsubmit="handleFormSubmit(event)">
+                    <div class="fg"><label>Full Name <span class="req">*</span></label><input type="text" required placeholder="Your full name"></div>
+                    <div class="fg"><label>Email Address <span class="req">*</span></label><input type="email" required placeholder="you@hospital.com"></div>
+                    <div class="fg">
+                        <label>Purpose of Inquiry <span class="req">*</span></label>
+                        <select required><option value="" disabled selected>-- Select --</option><option>Book a Demo</option><option>Technical Support</option><option>Other Inquiry</option></select>
+                    </div>
+                    <div class="fg"><label>Remarks</label><textarea placeholder="Tell us about your hospital and requirements..."></textarea></div>
+                    <button type="submit" class="form-submit">Submit Request</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="footer-inner">
+            <div class="footer-left">
+                <div class="footer-logo"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+                <span class="footer-brand">Empath</span>
+            </div>
+            <div class="footer-links"><a href="#">Privacy Policy</a></div>
+        </div>
+        <div class="footer-bottom">&copy; 2025 Holistic Synergicare Technologies. All rights reserved.</div>
+    </div>
+</footer>
+
+<!-- DEMO MODAL -->
+<div class="modal-overlay" id="demoModal">
+    <div class="modal">
+        <button class="modal-close" onclick="closeModal()"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+        <h3>Book a Demo</h3>
+        <p>See how Empath HIMS can transform your hospital operations.</p>
+        <div id="modalFormWrap">
+            <form id="modalForm" onsubmit="handleModalSubmit(event)">
+                <div class="fg"><label>Full Name <span class="req">*</span></label><input type="text" required placeholder="Your full name"></div>
+                <div class="fg"><label>Email Address <span class="req">*</span></label><input type="email" required placeholder="you@hospital.com"></div>
+                <div class="fg">
+                    <label>Purpose of Inquiry <span class="req">*</span></label>
+                    <select required><option value="" disabled selected>-- Select --</option><option>Book a Demo</option><option>Technical Support</option><option>Other Inquiry</option></select>
+                </div>
+                <div class="fg"><label>Remarks</label><textarea placeholder="Tell us about your hospital and requirements..."></textarea></div>
+                <button type="submit" class="form-submit">Submit Request</button>
+            </form>
+        </div>
+        <div class="form-success" id="modalSuccess">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <h4>Thank You!</h4>
+            <p>We've received your request and will get back to you shortly.</p>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Scroll shadow
+    window.addEventListener('scroll', () => {
+        document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 10);
+    });
+
+    // Fade in on scroll
+    const obs = new IntersectionObserver((entries) => {
+        entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+    document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
+
+    // Mobile
+    function toggleMobile() { document.getElementById('mobileMenu').classList.toggle('active'); }
+    function closeMobile() { document.getElementById('mobileMenu').classList.remove('active'); }
+
+    // Modal
+    function openModal(e) { e.preventDefault(); document.getElementById('demoModal').classList.add('active'); document.body.style.overflow = 'hidden'; }
+    function closeModal() {
+        document.getElementById('demoModal').classList.remove('active');
+        document.body.style.overflow = '';
+        // Reset after close
+        setTimeout(() => {
+            document.getElementById('modalFormWrap').style.display = '';
+            document.getElementById('modalSuccess').style.display = '';
+        }, 300);
+    }
+    document.getElementById('demoModal').addEventListener('click', function(e) { if (e.target === this) closeModal(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+    // Forms
+    function handleFormSubmit(e) {
+        e.preventDefault();
+        alert('Thank you! We will get back to you shortly.');
+        e.target.reset();
+    }
+    function handleModalSubmit(e) {
+        e.preventDefault();
+        document.getElementById('modalFormWrap').style.display = 'none';
+        document.getElementById('modalSuccess').style.display = 'block';
+        e.target.reset();
+    }
+</script>
+
+</body>
+</html>
